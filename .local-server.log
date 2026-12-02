@@ -1,0 +1,117 @@
+[11ty] Writing ./_site-dev/assets/ResumeMD_Backup/index.html from ./src/assets/ResumeMD_Backup.md (liquid)
+[11ty] Writing ./_site-dev/index.html from ./src/index.njk
+[11ty] Writing ./_site-dev/projects/cartooncampout.html from ./src/projects/cartoon-campout.njk
+[11ty] Writing ./_site-dev/projects/dynamicsr.html from ./src/projects/DynamicSR.njk
+[11ty] Writing ./_site-dev/projects/easy-dialogue-editor.html from ./src/projects/easy-dialogue-editor.njk
+[11ty] Writing ./_site-dev/projects/forlorn.html from ./src/projects/forlorn.njk
+[11ty] Writing ./_site-dev/projects/just-click-start.html from ./src/projects/JustClickStart.njk
+[11ty] Writing ./_site-dev/projects/papoila-3d-engine.html from ./src/projects/papoila.njk
+[11ty] Writing ./_site-dev/projects/the-naturals-descent.html from ./src/projects/the-naturals-descent.njk
+[11ty] Writing ./_site-dev/projects/TheShapeOfSilence.html from ./src/projects/TheShapeOfSilence.njk
+[11ty] Copied 67 Wrote 10 files in 0.73 seconds (v3.1.2)
+[11ty] Watching…
+[11ty] File changed: ./src/index.njk
+[11ty] Writing ./_site-dev/assets/ResumeMD_Backup/index.html from ./src/assets/ResumeMD_Backup.md (liquid)
+[11ty] Writing ./_site-dev/index.html from ./src/index.njk
+[11ty] Writing ./_site-dev/projects/cartooncampout.html from ./src/projects/cartoon-campout.njk
+[11ty] Writing ./_site-dev/projects/dynamicsr.html from ./src/projects/DynamicSR.njk
+[11ty] Writing ./_site-dev/projects/easy-dialogue-editor.html from ./src/projects/easy-dialogue-editor.njk
+[11ty] Writing ./_site-dev/projects/forlorn.html from ./src/projects/forlorn.njk
+[11ty] Writing ./_site-dev/projects/just-click-start.html from ./src/projects/JustClickStart.njk
+[11ty] Writing ./_site-dev/projects/papoila-3d-engine.html from ./src/projects/papoila.njk
+[11ty] Writing ./_site-dev/projects/the-naturals-descent.html from ./src/projects/the-naturals-descent.njk
+[11ty] Writing ./_site-dev/projects/TheShapeOfSilence.html from ./src/projects/TheShapeOfSilence.njk
+[11ty] Copied 67 Wrote 10 files in 0.93 seconds (v3.1.2)
+[11ty] Watching…
+[11ty] File changed: ./src/index.njk
+[11ty] Writing ./_site-dev/assets/ResumeMD_Backup/index.html from ./src/assets/ResumeMD_Backup.md (liquid)
+[11ty] Writing ./_site-dev/index.html from ./src/index.njk
+[11ty] Writing ./_site-dev/projects/cartooncampout.html from ./src/projects/cartoon-campout.njk
+[11ty] Writing ./_site-dev/projects/dynamicsr.html from ./src/projects/DynamicSR.njk
+[11ty] Writing ./_site-dev/projects/easy-dialogue-editor.html from ./src/projects/easy-dialogue-editor.njk
+[11ty] Writing ./_site-dev/projects/forlorn.html from ./src/projects/forlorn.njk
+[11ty] Writing ./_site-dev/projects/just-click-start.html from ./src/projects/JustClickStart.njk
+[11ty] Writing ./_site-dev/projects/papoila-3d-engine.html from ./src/projects/papoila.njk
+[11ty] Writing ./_site-dev/projects/the-naturals-descent.html from ./src/projects/the-naturals-descent.njk
+[11ty] Writing ./_site-dev/projects/TheShapeOfSilence.html from ./src/projects/TheShapeOfSilence.njk
+[11ty] File changed: ./src/script.js
+[11ty] Copied 67 Wrote 10 files in 0.66 seconds (v3.1.2)
+[11ty] You saved while Eleventy was running, let’s run again. (1 change)
+[11ty] Writing ./_site-dev/assets/ResumeMD_Backup/index.html from ./src/assets/ResumeMD_Backup.md (liquid)
+[11ty] Writing ./_site-dev/index.html from ./src/index.njk
+[11ty] Writing ./_site-dev/projects/cartooncampout.html from ./src/projects/cartoon-campout.njk
+[11ty] Writing ./_site-dev/projects/dynamicsr.html from ./src/projects/DynamicSR.njk
+[11ty] Writing ./_site-dev/projects/easy-dialogue-editor.html from ./src/projects/easy-dialogue-editor.njk
+[11ty] Writing ./_site-dev/projects/forlorn.html from ./src/projects/forlorn.njk
+[11ty] Writing ./_site-dev/projects/just-click-start.html from ./src/projects/JustClickStart.njk
+[11ty] Writing ./_site-dev/projects/papoila-3d-engine.html from ./src/projects/papoila.njk
+[11ty] Writing ./_site-dev/projects/the-naturals-descent.html from ./src/projects/the-naturals-descent.njk
+[11ty] Writing ./_site-dev/projects/TheShapeOfSilence.html from ./src/projects/TheShapeOfSilence.njk
+[11ty] Copied 67 Wrote 10 files in 0.57 seconds (v3.1.2)
+[11ty] Watching…
+[11ty] File added: ./src/assets/images/Papoila.png
+[11ty] Writing ./_site-dev/assets/ResumeMD_Backup/index.html from ./src/assets/ResumeMD_Backup.md (liquid)
+[11ty] Writing ./_site-dev/index.html from ./src/index.njk
+[11ty] Writing ./_site-dev/projects/cartooncampout.html from ./src/projects/cartoon-campout.njk
+[11ty] Writing ./_site-dev/projects/dynamicsr.html from ./src/projects/DynamicSR.njk
+[11ty] Writing ./_site-dev/projects/easy-dialogue-editor.html from ./src/projects/easy-dialogue-editor.njk
+[11ty] Writing ./_site-dev/projects/forlorn.html from ./src/projects/forlorn.njk
+[11ty] Writing ./_site-dev/projects/just-click-start.html from ./src/projects/JustClickStart.njk
+[11ty] Writing ./_site-dev/projects/papoila-3d-engine.html from ./src/projects/papoila.njk
+[11ty] Writing ./_site-dev/projects/the-naturals-descent.html from ./src/projects/the-naturals-descent.njk
+[11ty] Writing ./_site-dev/projects/TheShapeOfSilence.html from ./src/projects/TheShapeOfSilence.njk
+[11ty] Copied 68 Wrote 10 files in 0.60 seconds (v3.1.2)
+[11ty] Watching…
+[11ty] File changed: ./src/index.njk
+[11ty] Writing ./_site-dev/assets/ResumeMD_Backup/index.html from ./src/assets/ResumeMD_Backup.md (liquid)
+[11ty] Writing ./_site-dev/index.html from ./src/index.njk
+[11ty] Writing ./_site-dev/projects/cartooncampout.html from ./src/projects/cartoon-campout.njk
+[11ty] Writing ./_site-dev/projects/dynamicsr.html from ./src/projects/DynamicSR.njk
+[11ty] Writing ./_site-dev/projects/easy-dialogue-editor.html from ./src/projects/easy-dialogue-editor.njk
+[11ty] Writing ./_site-dev/projects/forlorn.html from ./src/projects/forlorn.njk
+[11ty] Writing ./_site-dev/projects/just-click-start.html from ./src/projects/JustClickStart.njk
+[11ty] Writing ./_site-dev/projects/papoila-3d-engine.html from ./src/projects/papoila.njk
+[11ty] Writing ./_site-dev/projects/the-naturals-descent.html from ./src/projects/the-naturals-descent.njk
+[11ty] Writing ./_site-dev/projects/TheShapeOfSilence.html from ./src/projects/TheShapeOfSilence.njk
+[11ty] Copied 68 Wrote 10 files in 2.48 seconds (247.9ms each, v3.1.2)
+[11ty] Watching…
+[11ty] File changed: ./src/projects/papoila.njk
+[11ty] Writing ./_site-dev/assets/ResumeMD_Backup/index.html from ./src/assets/ResumeMD_Backup.md (liquid)
+[11ty] Writing ./_site-dev/index.html from ./src/index.njk
+[11ty] Writing ./_site-dev/projects/cartooncampout.html from ./src/projects/cartoon-campout.njk
+[11ty] Writing ./_site-dev/projects/dynamicsr.html from ./src/projects/DynamicSR.njk
+[11ty] Writing ./_site-dev/projects/easy-dialogue-editor.html from ./src/projects/easy-dialogue-editor.njk
+[11ty] Writing ./_site-dev/projects/forlorn.html from ./src/projects/forlorn.njk
+[11ty] Writing ./_site-dev/projects/just-click-start.html from ./src/projects/JustClickStart.njk
+[11ty] Writing ./_site-dev/projects/papoila-3d-engine.html from ./src/projects/papoila.njk
+[11ty] Writing ./_site-dev/projects/the-naturals-descent.html from ./src/projects/the-naturals-descent.njk
+[11ty] Writing ./_site-dev/projects/TheShapeOfSilence.html from ./src/projects/TheShapeOfSilence.njk
+[11ty] Copied 68 Wrote 10 files in 0.49 seconds (v3.1.2)
+[11ty] Watching…
+[11ty] File changed: ./src/projects/papoila.njk
+[11ty] Writing ./_site-dev/assets/ResumeMD_Backup/index.html from ./src/assets/ResumeMD_Backup.md (liquid)
+[11ty] Writing ./_site-dev/index.html from ./src/index.njk
+[11ty] Writing ./_site-dev/projects/cartooncampout.html from ./src/projects/cartoon-campout.njk
+[11ty] Writing ./_site-dev/projects/dynamicsr.html from ./src/projects/DynamicSR.njk
+[11ty] Writing ./_site-dev/projects/easy-dialogue-editor.html from ./src/projects/easy-dialogue-editor.njk
+[11ty] Writing ./_site-dev/projects/forlorn.html from ./src/projects/forlorn.njk
+[11ty] Writing ./_site-dev/projects/just-click-start.html from ./src/projects/JustClickStart.njk
+[11ty] Writing ./_site-dev/projects/papoila-3d-engine.html from ./src/projects/papoila.njk
+[11ty] Writing ./_site-dev/projects/the-naturals-descent.html from ./src/projects/the-naturals-descent.njk
+[11ty] Writing ./_site-dev/projects/TheShapeOfSilence.html from ./src/projects/TheShapeOfSilence.njk
+[11ty] Copied 68 Wrote 10 files in 0.45 seconds (v3.1.2)
+[11ty] Watching…
+[11ty] File deleted: ./src/assets/documents/cv-guilhermefigueira.pdf
+[11ty] File added: ./src/assets/documents/cv_guilhermefigueira.pdf
+[11ty] Writing ./_site-dev/assets/ResumeMD_Backup/index.html from ./src/assets/ResumeMD_Backup.md (liquid)
+[11ty] Writing ./_site-dev/index.html from ./src/index.njk
+[11ty] Writing ./_site-dev/projects/cartooncampout.html from ./src/projects/cartoon-campout.njk
+[11ty] Writing ./_site-dev/projects/dynamicsr.html from ./src/projects/DynamicSR.njk
+[11ty] Writing ./_site-dev/projects/easy-dialogue-editor.html from ./src/projects/easy-dialogue-editor.njk
+[11ty] Writing ./_site-dev/projects/forlorn.html from ./src/projects/forlorn.njk
+[11ty] Writing ./_site-dev/projects/just-click-start.html from ./src/projects/JustClickStart.njk
+[11ty] Writing ./_site-dev/projects/papoila-3d-engine.html from ./src/projects/papoila.njk
+[11ty] Writing ./_site-dev/projects/the-naturals-descent.html from ./src/projects/the-naturals-descent.njk
+[11ty] Writing ./_site-dev/projects/TheShapeOfSilence.html from ./src/projects/TheShapeOfSilence.njk
+[11ty] Copied 68 Wrote 10 files in 0.41 seconds (v3.1.2)
+[11ty] Watching…
